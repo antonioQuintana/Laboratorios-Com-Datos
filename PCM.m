@@ -1,3 +1,5 @@
+% "fuente https://www.mathworks.com/matlabcentral/fileexchange/14484-pcm-modulation?utm_source=copilot.com"
+
 function varargout = PCM(varargin)
 % PCM M-file for PCM.fig
 %      PCM was designed in order to show how PCM works

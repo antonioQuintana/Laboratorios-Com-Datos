@@ -40,6 +40,7 @@ Todos los programas se pueden ejecutar directamente desde la **Ventana de Comand
     *   **Uso:** Recibe una secuencia digital de 11 bits y grafica las ondas de codificación de línea: NRZ-L, NRZI, Bipolar-AMI, Pseudoternario, Manchester y Manchester Diferencial.
     *   **Ejecución:** Escribir `L3_codificacion_digital` o `codificacion_digital` en la consola.
 *   **[PCM.m](PCM.m)** y **[PCM.fig](PCM.fig)**:
+    *   **Obtenido en:** https://www.mathworks.com/matlabcentral/fileexchange/14484-pcm-modulation?utm_source=copilot.com  
     *   **Tipo:** Interfaz Gráfica (GUI - GUIDE).
     *   **Uso:** Simulador completo de modulación PCM. Permite graficar la señal analógica, realizar muestreo (ideal, natural, zero-order hold), cuantizar la señal mediante iteraciones y generar el flujo binario final.
     *   **Ejecución:** Escribir `PCM` en la consola.
